@@ -2,41 +2,115 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ethan McGinnis</title>
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <meta name="description" content="Ethan McGinnis — Christian and civil engineering student at the University of Missouri, from Kirkwood, Missouri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --ink: #f4f1ea;
+      --muted: #c9cfd8;
+      --line: rgba(255,255,255,0.22);
+      --accent: #9fd3e6;
+    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 0;
-      font-family: 'Orbitron', sans-serif;
-      color: white;
-      text-align: center;
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      background-color: #2a3b4c;
       background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80');
       background-size: cover;
       background-position: center;
+      background-attachment: fixed;
     }
-    .content {
-      background-color: rgba(0, 0, 0, 0.6);
-      padding: 2rem;
-      border-radius: 12px;
+    main {
+      max-width: 680px;
+      margin: 12vh auto 8vh;
+      padding: 48px 44px 36px;
+      background: rgba(10, 18, 28, 0.62);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      border-radius: 16px;
+    }
+    @media (max-width: 720px) {
+      main { margin: 6vh 14px; padding: 36px 24px 28px; }
+      body { background-attachment: scroll; }
     }
     h1 {
-      font-size: 3rem;
-      margin-bottom: 1rem;
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2.6rem, 7vw, 3.6rem);
+      line-height: 1.05;
+      margin: 0 0 12px;
+      letter-spacing: -0.01em;
     }
-    p {
-      font-size: 1.25rem;
+    .tagline {
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 32px;
+    }
+    h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 500;
+      font-size: 1.35rem;
+      margin: 32px 0 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    p { margin: 0 0 16px; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 10px 0; }
+    li strong { display: block; font-weight: 500; }
+    li span { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 0.85rem;
     }
   </style>
 </head>
 <body>
-  <div class="content">
-    <h1>Here is Ethan's Website</h1>
-    <p>More stuff coming soon...</p>
-  </div>
+  <main>
+    <h1>Ethan McGinnis</h1>
+    <p class="tagline">Christian &middot; Civil Engineering Student</p>
+
+    <section>
+      <h2>About</h2>
+      <p>I'm a civil engineering student at the University of Missouri, finishing my degree in December 2026. I grew up in Kirkwood, Missouri, and I'm interested in structural engineering and in how good design and building make a community better.</p>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <ul>
+        <li>
+          <strong>B.S. Civil Engineering, University of Missouri</strong>
+          <span>Expected December 2026</span>
+        </li>
+        <li>
+          <strong>Structural Engineering Intern, McGinnis &amp; Associates</strong>
+          <span>Summer 2026 &middot; Mezzanines, sheds, and access floors</span>
+        </li>
+        <li>
+          <strong>Intern, Office of a U.S. Senator</strong>
+          <span>2026</span>
+        </li>
+        <li>
+          <strong>Senior Capstone</strong>
+          <span>Structural design, including wind load calculations</span>
+        </li>
+      </ul>
+    </section>
+
+    <footer>&copy; 2026 Ethan McGinnis &middot; Kirkwood, Missouri</footer>
+  </main>
 </body>
 </html>
