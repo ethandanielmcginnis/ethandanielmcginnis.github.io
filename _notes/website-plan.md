@@ -10,16 +10,30 @@ Written Dec 18, 2026. This folder starts with an underscore, so GitHub Pages lea
 
 ## The tabs
 
-**Home · (work tab, name TBD) · Interests · Bookshelf**
+**Home · Background · Interests · Bookshelf**
 
 Each tab is its own page, so any one of them can be linked directly:
 
 | Tab | Address | What's on it |
 |---|---|---|
 | Home | ethanmcginnis.com | What's there now: headshot, name, tagline, About, Highlights, LinkedIn |
-| Work tab (name TBD) | ethanmcginnis.com/work (or matching the name) | What I do and where I'm headed, **not** a résumé (not job hunting): current role, education, experience, capstone, later PE progress. **No résumé PDF.** |
+| Background | ethanmcginnis.com/background | A log of where I've been and what I'm doing, **not** a résumé (not job hunting). **No résumé PDF.** See below. |
 | Interests | ethanmcginnis.com/interests | One card per interest: title, 1–2 sentences, optional photo |
-| Bookshelf | ethanmcginnis.com/books | Every book I've read as a grid of covers |
+| Bookshelf | ethanmcginnis.com/books | Every book I've read: a list with a small cover on each row. See below. |
+
+## Background (decided)
+
+Two parts, one or two lines per entry:
+
+- **Now:** Structural Designer at McGinnis & Associates (from January 2027). Add PE progress later.
+- **Mizzou:** B.S. Civil Engineering; Sigma Nu; internship at Kimley-Horn; Intern, Office of a U.S. Senator (Spring & Fall 2026); Structural Engineering Intern, McGinnis & Associates (Summer 2026); senior capstone; maybe the 3D printing club.
+
+## Bookshelf (decided)
+
+- A list styled like Highlights: a small cover thumbnail on each row, all cropped to the same size, with title and author next to it.
+- Grouped by the year I read it, newest first.
+- Covers from Open Library's free cover database.
+- No big cover grid.
 
 ## Interests cards (decided)
 
@@ -41,17 +55,21 @@ Five cards is about right. Don't go past six.
 
 ## Step 2: Open questions
 
-- [ ] **Bookshelf: what does each book show?** Pick from cover, title and author, the date I finished it, a rating, or a one-line takeaway. Skipping ratings keeps it from reading like reviews.
-- [ ] **Bookshelf: grouping?** By year read or by topic.
-- [ ] **Name for the work tab.** Not "Professional" or "Résumé". Options: Work, What I Do, Background, Path.
+- [x] **Bookshelf layout:** small covers in a list, grouped by year.
+- [ ] **Bookshelf extras?** Add a one-line takeaway per book, or keep it to cover, title and author. (No ratings.)
 - [x] **Résumé PDF?** No. Not looking for a job.
+- [x] **Tab name:** Background.
+- [ ] **Kimley-Horn:** role (intern? co-op?), office location, and dates.
+- [ ] **Sigma Nu:** any roles held.
+- [ ] **3D printing club:** include or not? Any role?
+- [ ] **Years at Mizzou:** start year to Dec 2026.
 - [ ] **The 1–2 sentences for each Interests card.** Claude drafts them and Ethan edits, or Ethan writes them himself.
 
 ## Step 3: Claude builds (one preview, nothing live yet)
 
 - [ ] Move the shared styles into one `style.css` so all four pages match exactly.
 - [ ] Add the tab bar to the top of the panel, highlighting the current page. It must work on a phone.
-- [ ] Build the work tab page, `interests.html` and `books.html`.
+- [ ] Build `background.html`, `interests.html` and `books.html`.
 - [ ] Store the book list in a simple file (`books.json` or similar) so adding a book later is a one-line change.
 - [ ] Shrink and save photos into an `images/` folder so pages load fast.
 - [ ] Show Ethan a preview of every page, on a computer and a phone.
