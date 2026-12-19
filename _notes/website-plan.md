@@ -36,7 +36,7 @@ Two parts, one or two lines per entry:
   - Structural Engineering Intern, McGinnis & Associates, the family firm (Summer 2026)
   - Counselor, Kanakuk K-7 (2026)
   - Senior capstone
-  - Maybe the 3D printing club
+  - (No 3D printing club: keep it uncluttered.)
 
 ## Books tab (decided)
 
@@ -53,10 +53,10 @@ Two parts, one or two lines per entry:
 1. **Building & woodworking**: things I make with my hands, like the partner desk, the CNC router build and 3D printing. Gets photos.
 2. **Local government**: following city councils, agendas and zoning. Say **"Greater St. Louis"** or "regional." Don't name Kirkwood on this card.
 3. **Real estate & development**
-4. **Home automation (Jarvis)**
+4. **Sports & recreation** (which sports: TBD)
 5. **Piano**
 
-Five cards is about right. Don't go past six.
+Home automation folded into Building & making. Minimal is the goal: five short cards, one photo.
 
 ---
 
@@ -76,8 +76,8 @@ Five cards is about right. Don't go past six.
 - [x] **Kimley-Horn dates:** Summer 2025.
 - [x] **Sigma Nu:** Risk Reduction Chairman.
 - [x] **Kanakuk K-7 counselor:** 2026.
-- [ ] **Firm name on the site:** "McGinnis & Associates" (what the site says now) or "McGinnis Engineering"?
-- [ ] **3D printing club:** include or not? Any role?
+- [x] **Firm name on the site:** McGinnis & Associates.
+- [x] **3D printing club:** no.
 - [x] **Years at Mizzou:** 2022 to Dec 2026.
 - [ ] **The 1–2 sentences for each Interests card.** Claude drafts them and Ethan edits, or Ethan writes them himself.
 
