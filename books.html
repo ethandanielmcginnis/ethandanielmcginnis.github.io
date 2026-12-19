@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Books · Ethan McGinnis</title>
+  <meta name="description" content="Ethan McGinnis, civil engineering graduate of the University of Missouri, from Kirkwood, Missouri.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sheet">
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="interests.html">Interests</a>
+      <a href="books.html" aria-current="page">Books</a>
+    </nav>
+    <main>
+      <h1 class="page">Books</h1>
+      <p class="lede">Books I've read, newest first.</p>
+
+      <div id="shelf"></div>
+
+      <footer>&copy; 2026 Ethan McGinnis &middot; Kirkwood, Missouri</footer>
+    </main>
+  </div>
+  <script src="books.js"></script>
+  <script>
+  {
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const books = window.BOOKS || [];
+    const groups = {};
+    for (const b of books) (groups[b.year || 'Earlier'] ||= []).push(b);
+    const keys = Object.keys(groups).sort((a, b) => a === 'Earlier' ? 1 : b === 'Earlier' ? -1 : b - a);
+    const showHeads = !(keys.length === 1 && keys[0] === 'Earlier');
+    const row = b => `<li>${b.isbn
+        ? `<img src="https://covers.openlibrary.org/b/isbn/${esc(b.isbn)}-M.jpg" alt="" loading="lazy" onerror="this.outerHTML='<span class=nocover></span>'">`
+        : '<span class="nocover"></span>'}
+      <div><strong>${esc(b.title)}</strong><span>${esc(b.author)}</span></div></li>`;
+    document.getElementById('shelf').innerHTML = keys.map(k =>
+      (showHeads ? `<h2>${esc(k)}</h2>` : '') + `<ul class="books">${groups[k].map(row).join('')}</ul>`).join('');
+  }
+  </script>
+</body>
+</html>

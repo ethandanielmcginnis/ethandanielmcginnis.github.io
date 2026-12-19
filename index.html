@@ -4,139 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ethan McGinnis</title>
-  <meta name="description" content="Ethan McGinnis — Christian and civil engineering student at the University of Missouri, from Kirkwood, Missouri.">
+  <meta name="description" content="Ethan McGinnis — Christian and civil engineer from Kirkwood, Missouri; University of Missouri graduate.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #f4f1ea;
-      --muted: #c9cfd8;
-      --line: rgba(255,255,255,0.22);
-      --accent: #9fd3e6;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      color: var(--ink);
-      font-family: 'Inter', system-ui, sans-serif;
-      font-size: 17px;
-      line-height: 1.65;
-      background-color: #2a3b4c;
-      background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80');
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-    }
-    main {
-      max-width: 680px;
-      margin: 12vh auto 8vh;
-      padding: 48px 44px 36px;
-      background: rgba(10, 18, 28, 0.62);
-      backdrop-filter: blur(6px);
-      -webkit-backdrop-filter: blur(6px);
-      border-radius: 16px;
-    }
-    @media (max-width: 720px) {
-      main { margin: 6vh 14px; padding: 36px 24px 28px; }
-      body { background-attachment: scroll; }
-    }
-    .headshot {
-      display: block;
-      width: 140px; height: 140px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid rgba(255,255,255,0.85);
-      box-shadow: 0 6px 24px rgba(0,0,0,0.35);
-      margin: 0 0 24px;
-    }
-    h1 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-weight: 600;
-      font-size: clamp(2.6rem, 7vw, 3.6rem);
-      line-height: 1.05;
-      margin: 0 0 12px;
-      letter-spacing: -0.01em;
-    }
-    .tagline {
-      color: var(--accent);
-      font-weight: 500;
-      font-size: 1.05rem;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin: 0 0 32px;
-    }
-    h2 {
-      font-family: 'Fraunces', Georgia, serif;
-      font-weight: 500;
-      font-size: 1.35rem;
-      margin: 32px 0 12px;
-      padding-top: 24px;
-      border-top: 1px solid var(--line);
-    }
-    p { margin: 0 0 16px; }
-    ul { list-style: none; padding: 0; margin: 0; }
-    li { padding: 10px 0; }
-    li strong { display: block; font-weight: 500; }
-    li span { color: var(--muted); font-size: 0.95rem; }
-    .links { margin-top: 32px; }
-    .links a {
-      display: inline-flex; align-items: center; gap: 8px;
-      color: var(--ink); text-decoration: none; font-weight: 500;
-      padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px;
-      transition: background 0.2s, border-color 0.2s;
-    }
-    .links a:hover { background: rgba(255,255,255,0.1); border-color: var(--accent); }
-    .links svg { width: 18px; height: 18px; fill: currentColor; }
-    footer {
-      margin-top: 40px;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <img class="headshot" src="headshot.jpg" alt="Photo of Ethan McGinnis" width="140" height="140">
-    <h1>Ethan McGinnis</h1>
-    <p class="tagline">Christian &middot; Civil Engineering Student</p>
+  <div class="sheet">
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="interests.html">Interests</a>
+      <a href="books.html">Books</a>
+    </nav>
+    <main>
+      <img class="headshot" src="headshot.jpg" alt="Photo of Ethan McGinnis" width="140" height="140">
+      <h1>Ethan McGinnis</h1>
+      <p class="tagline">Christian &middot; Civil Engineer</p>
 
-    <section>
-      <h2>About</h2>
-      <p>I'm a civil engineering student at the University of Missouri, finishing my degree in December 2026. I grew up in Kirkwood, Missouri, and I'm interested in structural engineering and in how good design and building make a community better.</p>
-    </section>
+      <section>
+        <h2>About</h2>
+        <p>I grew up in Kirkwood, Missouri, and studied civil engineering at the University of Missouri. I'm interested in structural engineering and in how good design and building make a community better.</p>
+      </section>
 
-    <section>
-      <h2>Highlights</h2>
-      <ul>
-        <li>
-          <strong>B.S. Civil Engineering, University of Missouri</strong>
-          <span>Expected December 2026</span>
-        </li>
-        <li>
-          <strong>Structural Engineering Intern, McGinnis &amp; Associates</strong>
-          <span>Summer 2026 &middot; Mezzanines, sheds, and access floors</span>
-        </li>
-        <li>
-          <strong>Intern, Office of a U.S. Senator</strong>
-          <span>Spring &amp; Fall 2026</span>
-        </li>
-        <li>
-          <strong>Senior Capstone</strong>
-          <span>Structural design, including wind load calculations</span>
-        </li>
-      </ul>
-    </section>
+      <section>
+        <h2>Highlights</h2>
+        <ul>
+          <li>
+            <strong>Structural Designer, McGinnis &amp; Associates</strong>
+            <span>Starting January 2027 &middot; Intern, Summer 2026</span>
+          </li>
+          <li>
+            <strong>B.S. Civil Engineering, University of Missouri</strong>
+            <span>December 2026</span>
+          </li>
+          <li>
+            <strong>Intern, Office of a U.S. Senator</strong>
+            <span>Spring &amp; Fall 2026</span>
+          </li>
+          <li>
+            <strong>Intern, Kimley-Horn</strong>
+            <span>Summer 2025 &middot; Surface Water team, Dallas, Texas</span>
+          </li>
+          <li>
+            <strong>Counselor, Kanakuk K-7</strong>
+            <span>2026</span>
+          </li>
+        </ul>
+      </section>
 
-    <div class="links">
-      <a href="https://www.linkedin.com/in/ethandmcg" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        LinkedIn
-      </a>
-    </div>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/ethandmcg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          LinkedIn
+        </a>
+      </div>
 
-    <footer>&copy; 2026 Ethan McGinnis &middot; Kirkwood, Missouri</footer>
-  </main>
+      <footer>&copy; 2026 Ethan McGinnis &middot; Kirkwood, Missouri</footer>
+    </main>
+  </div>
 </body>
 </html>
