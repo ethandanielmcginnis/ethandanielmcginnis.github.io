@@ -1,5 +1,7 @@
 # Website plan: tabs update
 
+> **Update (Dec 18, late):** the Background tab was dropped to avoid repeating Home. Final tabs: **Home · Interests · Books**. Home keeps its Highlights list: Structural Designer at McGinnis & Associates (starting Jan 2027 · intern Summer 2026), B.S. Civil Engineering (Dec 2026), Office of a U.S. Senator (Spring & Fall 2026), Kimley-Horn (Summer 2025, Surface Water, Dallas), Kanakuk K-7 counselor (2026). Left off on purpose: capstone, Sigma Nu, 3D printing club. **Purpose of the site:** what people find when they look me up; shows I take myself seriously in a lighthearted way. Sections below about Background are kept for history.
+
 Written Dec 18, 2026. This folder starts with an underscore, so GitHub Pages leaves it off ethanmcginnis.com.
 
 **Deadline:** live before the LinkedIn graduation post. The link to ethanmcginnis.com goes in that post's first comment, so the site has to be finished before the post goes up.
