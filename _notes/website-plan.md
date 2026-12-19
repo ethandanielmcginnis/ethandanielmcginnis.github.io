@@ -26,7 +26,7 @@ Each tab is its own page, so any one of them can be linked directly:
 Two parts, one or two lines per entry:
 
 - **Now:** Structural Designer at McGinnis & Associates (from January 2027). Add PE progress later.
-- **Mizzou:** B.S. Civil Engineering; Sigma Nu; internship at Kimley-Horn; Intern, Office of a U.S. Senator (Spring & Fall 2026); Structural Engineering Intern, McGinnis & Associates (Summer 2026); senior capstone; maybe the 3D printing club.
+- **Mizzou (2022–2026):** B.S. Civil Engineering; Sigma Nu (Risk Reduction); Kimley-Horn intern, Surface Water team, Dallas TX; Intern, Office of a U.S. Senator (Spring & Fall 2026); Structural Engineering Intern, McGinnis & Associates (Summer 2026); senior capstone; maybe the 3D printing club.
 
 ## Bookshelf (decided)
 
@@ -50,7 +50,7 @@ Five cards is about right. Don't go past six.
 ## Step 1: Ethan gathers these
 
 - [ ] **Photos for Interests.** At least one good photo for Building & woodworking (the desk or a finished piece). Photos for the other cards are optional. A card looks fine without one.
-- [ ] **Book list.** Type it out or point to where it lives (Goodreads, a note, the Jarvis vault).
+- [ ] **Book list (starter shelf).** Don't do the whole list before launch. Type 5–10 books you remember, titles only. Claude finds authors, covers and years. Add more any time, one line each.
 - [ ] **Answer the open questions below.**
 
 ## Step 2: Open questions
@@ -59,10 +59,11 @@ Five cards is about right. Don't go past six.
 - [ ] **Bookshelf extras?** Add a one-line takeaway per book, or keep it to cover, title and author. (No ratings.)
 - [x] **Résumé PDF?** No. Not looking for a job.
 - [x] **Tab name:** Background.
-- [ ] **Kimley-Horn:** role (intern? co-op?), office location, and dates.
-- [ ] **Sigma Nu:** any roles held.
+- [x] **Kimley-Horn:** intern, Surface Water team, Dallas TX.
+- [ ] **Kimley-Horn dates:** which summer?
+- [x] **Sigma Nu:** Risk Reduction (confirm exact title, e.g. Risk Reduction Chair).
 - [ ] **3D printing club:** include or not? Any role?
-- [ ] **Years at Mizzou:** start year to Dec 2026.
+- [x] **Years at Mizzou:** 2022 to Dec 2026.
 - [ ] **The 1–2 sentences for each Interests card.** Claude drafts them and Ethan edits, or Ethan writes them himself.
 
 ## Step 3: Claude builds (one preview, nothing live yet)
