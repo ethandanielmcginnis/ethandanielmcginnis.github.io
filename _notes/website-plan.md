@@ -4,13 +4,15 @@ Written Dec 18, 2026. This folder starts with an underscore, so GitHub Pages lea
 
 **Deadline:** live before the LinkedIn graduation post. The link to ethanmcginnis.com goes in that post's first comment, so the site has to be finished before the post goes up.
 
-**Rule:** the vibe stays exactly the same. Keep the beach photo, the dark frosted panel, the fonts (Fraunces + Inter) and the light-blue accent. The only new piece is a slim row of tabs at the top of the panel.
+**Rule:** the vibe stays exactly the same. Keep the beach photo, the dark frosted panel, the fonts (Fraunces + Inter) and the light-blue accent. The only new piece is the tabs.
+
+**Tab style (decided): like Safari tabs.** The tabs sit on the top edge of the panel. The current tab is the same frosted color as the panel, so it looks like one piece of glass; the others are a bit more see-through. Short names so all four fit on a phone. Edges must line up exactly; check on a computer and a phone.
 
 ---
 
 ## The tabs
 
-**Home · Background · Interests · Bookshelf**
+**Home · Background · Interests · Books**
 
 Each tab is its own page, so any one of them can be linked directly:
 
@@ -19,7 +21,7 @@ Each tab is its own page, so any one of them can be linked directly:
 | Home | ethanmcginnis.com | What's there now: headshot, name, tagline, About, Highlights, LinkedIn |
 | Background | ethanmcginnis.com/background | A log of where I've been and what I'm doing, **not** a résumé (not job hunting). **No résumé PDF.** See below. |
 | Interests | ethanmcginnis.com/interests | One card per interest: title, 1–2 sentences, optional photo |
-| Bookshelf | ethanmcginnis.com/books | Every book I've read: a list with a small cover on each row. See below. |
+| Books | ethanmcginnis.com/books | Every book I've read: a list with a small cover on each row. See below. |
 
 ## Background (decided)
 
@@ -28,11 +30,14 @@ Two parts, one or two lines per entry:
 - **Now:** Structural Designer at McGinnis & Associates (from January 2027). Add PE progress later.
 - **Mizzou (2022–2026):** B.S. Civil Engineering; Sigma Nu (Risk Reduction); Kimley-Horn intern, Surface Water team, Dallas TX; Intern, Office of a U.S. Senator (Spring & Fall 2026); Structural Engineering Intern, McGinnis & Associates (Summer 2026); senior capstone; maybe the 3D printing club.
 
-## Bookshelf (decided)
+## Books tab (decided)
 
 - A list styled like Highlights: a small cover thumbnail on each row, all cropped to the same size, with title and author next to it.
 - Grouped by the year I read it, newest first.
 - Covers from Open Library's free cover database.
+- **Where the list lives:** one running log of every book in the Jarvis vault: `S:\vault\human\books.md` (private, never trimmed). Columns: Title, Author, Finished, Status (reading / finished / put down), Show on site (yes / no), Notes (private).
+- **Only rows with Show on site = yes go on the website.** When the site is updated, Claude copies just the title, author and year of those rows into the site's `books.json`. Notes and "no" rows never leave the vault.
+- Starter shelf: Deep Work, The Ruthless Elimination of Hurry, Middlemarch.
 - No big cover grid.
 
 ## Interests cards (decided)
@@ -50,7 +55,7 @@ Five cards is about right. Don't go past six.
 ## Step 1: Ethan gathers these
 
 - [ ] **Photos for Interests.** At least one good photo for Building & woodworking (the desk or a finished piece). Photos for the other cards are optional. A card looks fine without one.
-- [ ] **Book list (starter shelf).** Don't do the whole list before launch. Type 5–10 books you remember, titles only. Claude finds authors, covers and years. Add more any time, one line each.
+- [x] **Book list (starter shelf):** 3 books in `S:\vault\human\books.md`. Add more any time; finish years are optional.
 - [ ] **Answer the open questions below.**
 
 ## Step 2: Open questions
@@ -71,7 +76,7 @@ Five cards is about right. Don't go past six.
 - [ ] Move the shared styles into one `style.css` so all four pages match exactly.
 - [ ] Add the tab bar to the top of the panel, highlighting the current page. It must work on a phone.
 - [ ] Build `background.html`, `interests.html` and `books.html`.
-- [ ] Store the book list in a simple file (`books.json` or similar) so adding a book later is a one-line change.
+- [ ] Make `books.json` from the "yes" rows of `S:\vault\human\books.md`; `books.html` reads it.
 - [ ] Shrink and save photos into an `images/` folder so pages load fast.
 - [ ] Show Ethan a preview of every page, on a computer and a phone.
 
