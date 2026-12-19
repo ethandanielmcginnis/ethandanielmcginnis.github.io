@@ -3,5 +3,5 @@
 window.BOOKS = [
   { "title": "Deep Work", "author": "Cal Newport", "year": "", "isbn": "9781455586691" },
   { "title": "The Ruthless Elimination of Hurry", "author": "John Mark Comer", "year": "", "isbn": "9780525653097" },
-  { "title": "Middlemarch", "author": "George Eliot", "year": "", "isbn": "9780141439549" }
+  { "title": "Middlemarch", "author": "George Eliot", "year": "", "isbn": "9781784877569" }
 ];
