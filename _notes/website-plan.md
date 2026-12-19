@@ -110,3 +110,7 @@ Home automation folded into Building & making. Minimal is the goal: four short c
 
 - Each Interests card can grow into its own page (e.g., a desk build log with photos).
 - An "Updates" section, so new posts go on the site instead of LinkedIn.
+
+## How the pages are made
+
+`_tools/build_pages.py` writes index.html, interests.html and books.html from one shared frame (tabs, footer). Edit text there, then run `python3 _tools/build_pages.py .` from the repo root. It also version-stamps style.css and books.js so browsers load updates. Folders starting with `_` are not published on the site.
