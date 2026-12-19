@@ -28,7 +28,15 @@ Each tab is its own page, so any one of them can be linked directly:
 Two parts, one or two lines per entry:
 
 - **Now:** Structural Designer at McGinnis & Associates (from January 2027). Add PE progress later.
-- **Mizzou (2022–2026):** B.S. Civil Engineering; Sigma Nu (Risk Reduction); Kimley-Horn intern, Surface Water team, Dallas TX; Intern, Office of a U.S. Senator (Spring & Fall 2026); Structural Engineering Intern, McGinnis & Associates (Summer 2026); senior capstone; maybe the 3D printing club.
+- **Mizzou (2022–2026):**
+  - B.S. Civil Engineering, University of Missouri (December 2026)
+  - Sigma Nu, Risk Reduction Chairman
+  - Intern, Kimley-Horn, Surface Water team, Dallas TX (Summer 2025)
+  - Intern, Office of a U.S. Senator (Spring & Fall 2026)
+  - Structural Engineering Intern, McGinnis & Associates, the family firm (Summer 2026)
+  - Counselor, Kanakuk K-7 (2026)
+  - Senior capstone
+  - Maybe the 3D printing club
 
 ## Books tab (decided)
 
@@ -65,8 +73,10 @@ Five cards is about right. Don't go past six.
 - [x] **Résumé PDF?** No. Not looking for a job.
 - [x] **Tab name:** Background.
 - [x] **Kimley-Horn:** intern, Surface Water team, Dallas TX.
-- [ ] **Kimley-Horn dates:** which summer?
-- [x] **Sigma Nu:** Risk Reduction (confirm exact title, e.g. Risk Reduction Chair).
+- [x] **Kimley-Horn dates:** Summer 2025.
+- [x] **Sigma Nu:** Risk Reduction Chairman.
+- [x] **Kanakuk K-7 counselor:** 2026.
+- [ ] **Firm name on the site:** "McGinnis & Associates" (what the site says now) or "McGinnis Engineering"?
 - [ ] **3D printing club:** include or not? Any role?
 - [x] **Years at Mizzou:** 2022 to Dec 2026.
 - [ ] **The 1–2 sentences for each Interests card.** Claude drafts them and Ethan edits, or Ethan writes them himself.
