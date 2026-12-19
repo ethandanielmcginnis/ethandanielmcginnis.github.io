@@ -6,7 +6,7 @@ Written Dec 18, 2026. This folder starts with an underscore, so GitHub Pages lea
 
 **Rule:** the vibe stays exactly the same. Keep the beach photo, the dark frosted panel, the fonts (Fraunces + Inter) and the light-blue accent. The only new piece is the tabs.
 
-**Tab style (decided): like Safari tabs.** The tabs sit on the top edge of the panel. The current tab is the same frosted color as the panel, so it looks like one piece of glass; the others are a bit more see-through. Short names so all four fit on a phone. Edges must line up exactly; check on a computer and a phone.
+**Tab style (decided): angled tabs** (slanted sides, like classic browser tabs). The tabs sit on the top edge of the panel. The current tab is the same frosted color as the panel, so it looks like one piece of glass; the others are a bit more see-through. Short names so all four fit on a phone. Edges must line up exactly; check on a computer and a phone.
 
 ---
 
@@ -53,10 +53,9 @@ Two parts, one or two lines per entry:
 1. **Building & woodworking**: things I make with my hands, like the partner desk, the CNC router build and 3D printing. Gets photos.
 2. **Local government**: following city councils, agendas and zoning. Say **"Greater St. Louis"** or "regional." Don't name Kirkwood on this card.
 3. **Real estate & development**
-4. **Sports & recreation** (which sports: TBD)
-5. **Piano**
+4. **Piano**
 
-Home automation folded into Building & making. Minimal is the goal: five short cards, one photo.
+Home automation folded into Building & making. Minimal is the goal: four short cards, one photo. (Sports card dropped.)
 
 ---
 
